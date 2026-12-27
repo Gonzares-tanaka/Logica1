@@ -10,7 +10,9 @@
 
 ## 公開と確認
 
-GitHub Pages の公開元は `main` ブランチのルートです。ローカルではこのフォルダで `python -m http.server 8000 --bind 127.0.0.1` を実行し、ブラウザで `http://127.0.0.1:8000/` を開いてください。
+GitHub Pages の公開元は `gh-pages` ブランチのルートです。更新時は `main` で内容を確認し、`git push origin main main:gh-pages` で両方のブランチに反映します。
+
+ローカルではこのフォルダで `python -m http.server 8000 --bind 127.0.0.1` を実行し、ブラウザで `http://127.0.0.1:8000/` を開いてください。
 
 ゲーム本体は Pyxel 製です。フォントのライセンスはゲーム内の同梱ファイルに収録しています。
 
