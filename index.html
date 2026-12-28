@@ -11,6 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://gonzares-tanaka.github.io/Logica1/assets/cut_star.png">
 <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+<link rel="preload" as="image" href="assets/logo.png">
 <link rel="stylesheet" href="site.css">
 <script src="site.js" defer></script>
 </head>
@@ -30,7 +31,7 @@
     <img class="hero-person right" src="assets/sakuya_normal.png" width="96" height="128" alt="">
     <div class="hero-text">
       <p class="tag">ロジックグリッド推理ADV</p>
-      <h1><img src="assets/logo.png" width="288" height="116" alt="LogicA! 未踏現象監査官"></h1>
+      <h1><img fetchpriority="high" src="assets/logo.png" width="288" height="116" alt="LogicA! 未踏現象監査官"></h1>
       <p class="catch">ケースは無傷。消えたのは、宝石だけ。</p>
       <a href="game.html" data-play class="play"><i></i>第1話をプレイ</a>
       <p class="note">ブラウザ版<span>◆</span>開発中</p>
@@ -99,8 +100,10 @@
     </div>
     <p class="rank"><strong>監査ランク</strong><span>ミスなし <b>A</b>　1回 <b>B</b>　2回 <b>C</b></span><span>宣言と追及で合計3回ミスすると監査打ち切り。</span></p>
     <details class="controls"><summary>操作方法・セーブについて</summary>
-      <p>スマートフォンは横向き推奨。タップで会話を進め、表示中ならそのページの全文を表示。捜査中は「システム」、会話中は右上のメニューからセーブできます。</p>
-      <p>キーボードは矢印キーで選択、Enter／Spaceで決定、Backspaceで戻る、Sでシステムを開きます。グリッドではTabで資料のタブを切り替え、Cで宣言できます。</p>
+      <p>スマホを縦に持つと、画面の下に台詞や資料が大きく表示されます。「左を拡大」「右を拡大」で見たい側を選び、拡大したままタップできます。「全体」で元の表示に戻ります。</p>
+      <p>台詞の表示中にタップすると全文が表示され、もう一度タップすると進みます。捜査中は「システム」、会話中は右上のメニューからセーブできます。</p>
+      <p>グリッドの「条件」タブで「一覧」を開くと、集めた条件を見比べられます。「消しゴム」を選び、消したいマスをタップ。再びボタンを押すと記入に戻ります。</p>
+      <p>キーボードは矢印キーで選択、Enter／Spaceで決定、Esc／X／Backspaceで戻る、Sでシステムを開きます。グリッドではTabで資料切替、条件タブでLを押すと一覧、Deleteで消しゴム切替、Cで宣言できます。</p>
       <p>手動セーブ9枠とオートセーブ1枠は、お使いのブラウザに保存されます。同じ端末・ブラウザでタイトルの「ロード」から再開できます。サイトデータの削除でセーブも消えるのでご注意ください。</p>
     </details>
   </section>
